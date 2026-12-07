@@ -30,7 +30,7 @@
 ```sh
 opencode plugin add opencode-message-navrail@latest
 # 或直接从 GitHub 安装
-opencode plugin add github:ShowBoy7816/opencode-message-navrail
+opencode plugin add github:youwowa/opencode-message-navrail
 ```
 
 也可以手动写进全局配置 `~/.config/opencode/opencode.json` 的 `plugins`：
@@ -46,7 +46,7 @@ opencode plugin add github:ShowBoy7816/opencode-message-navrail
 ### 从源码
 
 ```bash
-git clone https://github.com/ShowBoy7816/opencode-message-navrail.git
+git clone https://github.com/youwowa/opencode-message-navrail.git
 cd opencode-message-navrail
 npm install
 npm run build
